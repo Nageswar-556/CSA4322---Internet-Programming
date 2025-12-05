@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Daily Report - Traffic Squad</title>
+    <style>
+        body { font-family: sans-serif; margin: 20px; background-color: #f4f4f4; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { color: #0056b3; text-align: center; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { padding: 10px; border: 1px solid #ddd; text-align: left; }
+        th { background-color: #007bff; color: white; }
+        .summary { margin-top: 20px; padding: 15px; background-color: #e9f7ff; border-left: 5px solid #007bff; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚔 Daily Operations Report - <span id="currentDate">Date</span></h1>
+        
+        <div class="summary">
+            <h3>Key Summary</h3>
+            <p><strong>Total Cases Filed Today:</strong> <span id="totalCases">125</span></p>
+            <p><strong>Total Fine Imposed:</strong> <span id="totalFine">₹ 85,000</span></p>
+            <p><strong>New Police Logins Managed:</strong> <span id="newLogins">3</span></p>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Case ID</th>
+                    <th>Police ID</th>
+                    <th>Violation Type</th>
+                    <th>Fine Amount</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>TSQ001</td><td>P011</td><td>Speeding</td><td>₹ 1,000</td><td>Pending</td></tr>
+                <tr><td>TSQ002</td><td>P005</td><td>No Helmet</td><td>₹ 500</td><td>Paid</td></tr>
+            </tbody>
+        </table>
+
+        <p style="text-align: center; margin-top: 25px;">-- End of Daily Report --</p>
+    </div>
+    <script>
+        document.getElementById('currentDate').textContent = new Date().toLocaleDateString('en-IN');
+    </script>
+</body>
+</html>

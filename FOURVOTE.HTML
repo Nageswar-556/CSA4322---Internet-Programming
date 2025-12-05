@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoteOnline - Cast Your Vote</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; padding-top: 30px; }
+        .vote-form { width: 400px; margin: 0 auto; padding: 25px; border: 1px solid #ddd; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); }
+        .candidate-option { text-align: left; margin-bottom: 15px; padding: 10px; border: 1px solid #eee; border-radius: 5px; cursor: pointer; }
+        .candidate-option:hover { background-color: #f4f4f4; }
+        input[type="radio"] { margin-right: 10px; }
+        button { background-color: #007bff; color: white; padding: 12px 20px; border: none; border-radius: 6px; cursor: pointer; font-size: 16px; width: 100%; margin-top: 20px; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="vote-form">
+        <h2>🗳️ Cast Your Vote - District 4</h2>
+        <form action="/submit-vote" method="post">
+            <div class="candidate-option">
+                <input type="radio" id="candidateA" name="vote" value="A" required>
+                <label for="candidateA">Sarah Chen (The Green Party)</label>
+            </div>
+            <div class="candidate-option">
+                <input type="radio" id="candidateB" name="vote" value="B">
+                <label for="candidateB">David Smith (The Progress Party)</label>
+            </div>
+            <div class="candidate-option">
+                <input type="radio" id="candidateC" name="vote" value="C">
+                <label for="candidateC">Maria Rodriguez (The People's Choice)</label>
+            </div>
+            <button type="submit">Securely Submit Vote</button>
+        </form>
+    </div>
+</body>
+</html>

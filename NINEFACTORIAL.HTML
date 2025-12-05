@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Factorial</title>
+</head>
+<body style="font-family: sans-serif; text-align: center; margin-top: 50px;">
+    <h1>Factorial Result</h1>
+    <div id="result"></div>
+    <script>
+        let n = parseInt(prompt("Enter an integer:"));
+        let fac = 1;
+        if (n >= 0) {
+            for (let i = 1; i <= n; i++) { fac *= i; }
+            document.getElementById('result').innerHTML = `Factorial of ${n} is <b>${fac}</b>.`;
+        } else {
+            document.getElementById('result').innerHTML = 'Invalid input.';
+        }
+    </script>
+</body>
+</html>

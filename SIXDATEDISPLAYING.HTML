@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Current Time</title>
+</head>
+<body onload="startTime()">
+  <h1>Current Time:</h1>
+  <div id="txt"></div>
+  <script>
+    function startTime() {
+      document.getElementById('txt').innerHTML = new Date().toLocaleTimeString();
+      setTimeout(startTime, 1000);
+    }
+  </script>
+</body>
+</html>
